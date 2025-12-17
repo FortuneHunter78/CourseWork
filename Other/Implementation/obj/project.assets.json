@@ -1,0 +1,89 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "CryptoLib_DES/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/CryptoLib_DES.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CryptoLib_DES.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CryptoLib_DES/1.0.0": {
+      "type": "project",
+      "path": "../../DES/Implementation/CryptoLib_DES.csproj",
+      "msbuildProject": "../../DES/Implementation/CryptoLib_DES.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "CryptoLib_DES >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/vboxuser/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/vboxuser/CLionProjects/CourseWork/Other/Implementation/CryptoLib_New.csproj",
+      "projectName": "CryptoLib_New",
+      "projectPath": "/home/vboxuser/CLionProjects/CourseWork/Other/Implementation/CryptoLib_New.csproj",
+      "packagesPath": "/home/vboxuser/.nuget/packages/",
+      "outputPath": "/home/vboxuser/CLionProjects/CourseWork/Other/Implementation/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/vboxuser/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/home/vboxuser/CLionProjects/CourseWork/DES/Implementation/CryptoLib_DES.csproj": {
+              "projectPath": "/home/vboxuser/CLionProjects/CourseWork/DES/Implementation/CryptoLib_DES.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/vboxuser/CLionProjects/CourseWork/Other/Implementation/CryptoLib_New.csproj": {}
+  },
+  "projects": {
+    "/home/vboxuser/CLionProjects/CourseWork/DES/Implementation/CryptoLib_DES.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vboxuser/CLionProjects/CourseWork/DES/Implementation/CryptoLib_DES.csproj",
+        "projectName": "CryptoLib_DES",
+        "projectPath": "/home/vboxuser/CLionProjects/CourseWork/DES/Implementation/CryptoLib_DES.csproj",
+        "packagesPath": "/home/vboxuser/.nuget/packages/",
+        "outputPath": "/home/vboxuser/CLionProjects/CourseWork/DES/Implementation/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vboxuser/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/vboxuser/CLionProjects/CourseWork/Other/Implementation/CryptoLib_New.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vboxuser/CLionProjects/CourseWork/Other/Implementation/CryptoLib_New.csproj",
+        "projectName": "CryptoLib_New",
+        "projectPath": "/home/vboxuser/CLionProjects/CourseWork/Other/Implementation/CryptoLib_New.csproj",
+        "packagesPath": "/home/vboxuser/.nuget/packages/",
+        "outputPath": "/home/vboxuser/CLionProjects/CourseWork/Other/Implementation/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vboxuser/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/vboxuser/CLionProjects/CourseWork/DES/Implementation/CryptoLib_DES.csproj": {
+                "projectPath": "/home/vboxuser/CLionProjects/CourseWork/DES/Implementation/CryptoLib_DES.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
